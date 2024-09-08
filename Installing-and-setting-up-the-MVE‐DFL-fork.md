@@ -2,11 +2,11 @@ _**Please note:**_ This article is written with Windows 10/11 in mind. While it 
 
 
 Installing and updating the MVE-DFL fork is easiest via **Git**.
-If you don't already have it, it is recommended you install [Git for Windows](https://web.archive.org/web/20230307221507/https://gitforwindows.org/).
+If you don't already have it, it is recommended you install [Git for Windows](https://gitforwindows.org/).
 You do not need to know (almost) anything about Git itself, it will be enough to copy the commands from this article.
 
 
-### Additional .bat files
+## Additional .bat files
 It is recommended you download and extract the additional .bat files that make it easier to use some of the new functionality of this fork.
 You can download them from here: [DeepFaceLab-bat_files.zip](https://github.com/user-attachments/files/16921699/DeepFaceLab-bat_files.zip)
 And then simply extract them in your main DFL directory, next to your existing .bat files.
@@ -40,7 +40,7 @@ Inside your DFL directory you should find:
 Depending on which build you downloaded and extracted, your DFL directory will look something like this:  
 ![image](https://github.com/user-attachments/assets/46481f34-d9a4-4c17-92d0-4aff761b751b)
 
-You can now continue to [Installing the MVE-DFL fork with existing DFL installation].
+You can now continue to [Installing the MVE-DFL fork with existing DFL installation](https://github.com/MachineEditor/DeepFaceLab-MVE/wiki/Installing-and-setting-up-the-MVE%E2%80%90DFL-fork#installing-the-mve-dfl-fork-with-an-existing-dfl-installation).
 
 ***
 
@@ -98,4 +98,4 @@ After updates were pushed by developers, or for any other reason, update process
 
 ### Updating if you downloaded the zip and did not use Git
 You will need to download the latest full project's zip file and extract it.  
-Follow the steps 1-3 from [Installing without Git](https://web.archive.org/web/20230307221507/https://github.com/MachineEditor/DeepFaceLab/wiki/Installing-and-setting-up-this-DFL-fork#installing-without-git)
+Follow the steps 1-3 from [Installing without Git](https://github.com/MachineEditor/DeepFaceLab-MVE/wiki/Installing-and-setting-up-this-DFL-fork#installing-without-git)
